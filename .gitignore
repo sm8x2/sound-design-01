@@ -1,0 +1,19 @@
+# personal: the list of your own sounds and your own folder rules never go online
+library/catalog.json
+library/local.json
+sound map/
+
+# audio and video files
+*.wav
+*.mp3
+*.flac
+*.aif
+*.aiff
+*.m4a
+*.ogg
+*.mp4
+*.mov
+
+.DS_Store
+__pycache__/
+.venv/
