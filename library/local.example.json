@@ -1,0 +1,6 @@
+{
+  "private": ["whatsapp", "client voice"],
+  "rules": [["beat", "my beats folder/"], ["impact / slam", "my hits pack/"]],
+  "rights": [["commercial song: check the licence", "artist name"]],
+  "music_folders": ["my beats folder"]
+}
